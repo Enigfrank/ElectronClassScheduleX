@@ -216,4 +216,4 @@ ElectronClassScheduleX/
 
 ## 许可证
 
-本项目基于 [GNU General Public License v3.0](./LICENSE) 发布。使用、修改或分发本项目时，请遵守许可证条款。
+本项目基于 [GNU Affero General Public License v3.0](./LICENSE) 发布。使用、修改或分发本项目时，请遵守许可证条款。
